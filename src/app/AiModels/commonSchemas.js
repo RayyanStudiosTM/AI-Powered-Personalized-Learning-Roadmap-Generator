@@ -472,3 +472,345 @@ export const careerRecommendationsSchema = {
   },
   required: ["career_recommendations"],
 };
+
+
+
+export const learningPathSchema = {
+  description: "Detailed learning path for a specific topic with timeline and resources",
+  type: SchemaType.OBJECT,
+  properties: {
+    learning_path: {
+      type: SchemaType.OBJECT,
+      properties: {
+        topic: {
+          type: SchemaType.STRING,
+          description: "The main topic or subject of the learning path",
+        },
+        learningPath: {
+          type: SchemaType.OBJECT,
+          description: "Comprehensive learning path for the specified topic",
+          properties: {
+            pathOverview: {
+              type: SchemaType.OBJECT,
+              description: "Overview of the learning path",
+              properties: {
+                name: {
+                  type: SchemaType.STRING,
+                  description: "Name of the learning path",
+                },
+                description: {
+                  type: SchemaType.STRING,
+                  description: "Detailed description of the learning path and its goals",
+                },
+                difficultyLevel: {
+                  type: SchemaType.STRING,
+                  description: "Difficulty level of the learning path (e.g., Beginner, Intermediate, Advanced)",
+                },
+                targetAudience: {
+                  type: SchemaType.STRING,
+                  description: "Intended audience for the learning path (e.g., students, professionals)",
+                },
+              },
+              required: ["name", "description", "difficultyLevel", "targetAudience"],
+            },
+            timeline: {
+              type: SchemaType.OBJECT,
+              description: "Structured timeline for completing the learning path",
+              properties: {
+                totalDuration: {
+                  type: SchemaType.STRING,
+                  description: "Total estimated duration to complete the path (e.g., '4 months')",
+                },
+                weeklyCommitment: {
+                  type: SchemaType.STRING,
+                  description: "Estimated weekly time commitment (e.g., '6-8 hours')",
+                },
+                phases: {
+                  type: SchemaType.ARRAY,
+                  description: "Phases of the learning path with specific goals",
+                  items: {
+                    type: SchemaType.OBJECT,
+                    properties: {
+                      phaseName: {
+                        type: SchemaType.STRING,
+                        description: "Name of the phase (e.g., Foundation, Intermediate)",
+                      },
+                      duration: {
+                        type: SchemaType.STRING,
+                        description: "Estimated duration of the phase",
+                      },
+                      weekRange: {
+                        type: SchemaType.STRING,
+                        description: "Week range for this phase (e.g., 'Weeks 1-4')",
+                      },
+                      objectives: {
+                        type: SchemaType.ARRAY,
+                        description: "Learning objectives for this phase",
+                        items: {
+                          type: SchemaType.STRING,
+                        },
+                      },
+                    },
+                    required: ["phaseName", "duration", "weekRange", "objectives"],
+                  },
+                },
+              },
+              required: ["totalDuration", "weeklyCommitment", "phases"],
+            },
+            modules: {
+              type: SchemaType.ARRAY,
+              description: "Core modules covering the topic's key areas",
+              items: {
+                type: SchemaType.OBJECT,
+                properties: {
+                  moduleName: {
+                    type: SchemaType.STRING,
+                    description: "Name of the module",
+                  },
+                  description: {
+                    type: SchemaType.STRING,
+                    description: "Description of the module's content and purpose",
+                  },
+                  learningOutcomes: {
+                    type: SchemaType.ARRAY,
+                    description: "Expected outcomes after completing the module",
+                    items: {
+                      type: SchemaType.STRING,
+                    },
+                  },
+                  skillsDeveloped: {
+                    type: SchemaType.OBJECT,
+                    description: "Skills gained through this module",
+                    properties: {
+                      technicalSkills: {
+                        type: SchemaType.ARRAY,
+                        description: "Technical skills to be acquired",
+                        items: {
+                          type: SchemaType.OBJECT,
+                          properties: {
+                            skillName: {
+                              type: SchemaType.STRING,
+                              description: "Name of the technical skill",
+                            },
+                            toolsTechnologies: {
+                              type: SchemaType.ARRAY,
+                              description: "Associated tools or technologies",
+                              items: {
+                                type: SchemaType.STRING,
+                              },
+                            },
+                            proficiencyLevel: {
+                              type: SchemaType.STRING,
+                              description: "Expected proficiency level (e.g., Basic, Intermediate)",
+                            },
+                          },
+                          required: ["skillName", "toolsTechnologies", "proficiencyLevel"],
+                        },
+                      },
+                      softSkills: {
+                        type: SchemaType.ARRAY,
+                        description: "Soft skills to be developed",
+                        items: {
+                          type: SchemaType.STRING,
+                        },
+                      },
+                    },
+                    required: ["technicalSkills", "softSkills"],
+                  },
+                  resources: {
+                    type: SchemaType.OBJECT,
+                    description: "Recommended resources for the module",
+                    properties: {
+                      onlineCourses: {
+                        type: SchemaType.ARRAY,
+                        description: "Recommended online courses",
+                        items: {
+                          type: SchemaType.OBJECT,
+                          properties: {
+                            courseName: {
+                              type: SchemaType.STRING,
+                              description: "Name of the course",
+                            },
+                            platform: {
+                              type: SchemaType.STRING,
+                              description: "Platform offering the course (e.g., Coursera, edX)",
+                            },
+                            link: {
+                              type: SchemaType.STRING,
+                              description: "URL to access the course",
+                            },
+                            duration: {
+                              type: SchemaType.STRING,
+                              description: "Estimated duration to complete the course",
+                            },
+                          },
+                          required: ["courseName", "platform", "link", "duration"],
+                        },
+                      },
+                      readingMaterials: {
+                        type: SchemaType.ARRAY,
+                        description: "Recommended books or articles",
+                        items: {
+                          type: SchemaType.OBJECT,
+                          properties: {
+                            title: {
+                              type: SchemaType.STRING,
+                              description: "Title of the book or article",
+                            },
+                            author: {
+                              type: SchemaType.STRING,
+                              description: "Author of the material",
+                            },
+                            source: {
+                              type: SchemaType.STRING,
+                              description: "Source or publisher of the material",
+                            },
+                          },
+                          required: ["title", "author", "source"],
+                        },
+                      },
+                      practicalExercises: {
+                        type: SchemaType.ARRAY,
+                        description: "Hands-on exercises or projects",
+                        items: {
+                          type: SchemaType.OBJECT,
+                          properties: {
+                            exerciseName: {
+                              type: SchemaType.STRING,
+                              description: "Name of the exercise or project",
+                            },
+                            type: {
+                              type: SchemaType.STRING,
+                              description: "Type of exercise (e.g., coding challenge, case study)",
+                            },
+                            link: {
+                              type: SchemaType.STRING,
+                              description: "URL to access the exercise or project",
+                            },
+                          },
+                          required: ["exerciseName", "type", "link"],
+                        },
+                      },
+                    },
+                    required: ["onlineCourses", "readingMaterials", "practicalExercises"],
+                  },
+                },
+                required: ["moduleName", "description", "learningOutcomes", "skillsDeveloped", "resources"],
+              },
+            },
+            assessmentPlan: {
+              type: SchemaType.OBJECT,
+              description: "Plan for assessing progress in the learning path",
+              properties: {
+                assessments: {
+                  type: SchemaType.ARRAY,
+                  description: "Methods to evaluate learning progress",
+                  items: {
+                    type: SchemaType.OBJECT,
+                    properties: {
+                      assessmentType: {
+                        type: SchemaType.STRING,
+                        description: "Type of assessment (e.g., quiz, project, certification)",
+                      },
+                      description: {
+                        type: SchemaType.STRING,
+                        description: "Description of the assessment",
+                      },
+                      frequency: {
+                        type: SchemaType.STRING,
+                        description: "How often the assessment should be taken",
+                      },
+                      resources: {
+                        type: SchemaType.ARRAY,
+                        description: "Resources to prepare for the assessment",
+                        items: {
+                          type: SchemaType.STRING,
+                        },
+                      },
+                    },
+                    required: ["assessmentType", "description", "frequency", "resources"],
+                  },
+                },
+                progressTracking: {
+                  type: SchemaType.OBJECT,
+                  description: "Methods for tracking learning progress",
+                  properties: {
+                    tools: {
+                      type: SchemaType.ARRAY,
+                      description: "Tools or platforms for tracking progress",
+                      items: {
+                        type: SchemaType.STRING,
+                      },
+                    },
+                    metrics: {
+                      type: SchemaType.ARRAY,
+                      description: "Key metrics to monitor (e.g., completion rate, skill proficiency)",
+                      items: {
+                        type: SchemaType.STRING,
+                      },
+                    },
+                  },
+                  required: ["tools", "metrics"],
+                },
+              },
+              required: ["assessments", "progressTracking"],
+            },
+            supportResources: {
+              type: SchemaType.OBJECT,
+              description: "Additional support for learners",
+              properties: {
+                communities: {
+                  type: SchemaType.ARRAY,
+                  description: "Online communities or forums for learner support",
+                  items: {
+                    type: SchemaType.OBJECT,
+                    properties: {
+                      name: {
+                        type: SchemaType.STRING,
+                        description: "Name of the community",
+                      },
+                      platform: {
+                        type: SchemaType.STRING,
+                        description: "Platform hosting the community (e.g., Discord, Reddit)",
+                      },
+                      link: {
+                        type: SchemaType.STRING,
+                        description: "URL to join the community",
+                      },
+                    },
+                    required: ["name", "platform", "link"],
+                  },
+                },
+                mentorship: {
+                  type: SchemaType.OBJECT,
+                  description: "Mentorship opportunities for guidance",
+                  properties: {
+                    platforms: {
+                      type: SchemaType.ARRAY,
+                      description: "Platforms offering mentorship programs",
+                      items: {
+                        type: SchemaType.STRING,
+                      },
+                    },
+                    tips: {
+                      type: SchemaType.ARRAY,
+                      description: "Tips for finding and working with mentors",
+                      items: {
+                        type: SchemaType.STRING,
+                      },
+                    },
+                  },
+                  required: ["platforms", "tips"],
+                },
+              },
+              required: ["communities", "mentorship"],
+            },
+          },
+          required: ["pathOverview", "timeline", "modules", "assessmentPlan", "supportResources"],
+        },
+      },
+      required: ["topic", "learningPath"],
+    },
+  },
+  required: ["learning_path"],
+};

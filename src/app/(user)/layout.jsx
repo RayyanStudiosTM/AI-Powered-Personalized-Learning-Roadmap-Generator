@@ -84,7 +84,6 @@ const UserLayout = ({ children }) => {
     { link: "/dashboard/careerpath", id: "careerpath", label: "Career Path", icon: Waypoints },
     { link: "/dashboard/learningpath", id: "learningpath", label: "Learning Path", icon: Waypoints },
     { link: "/dashboard/forgebot", id: "forgebot", label: "ForgeBot", icon: Bot },
-    { link: "/dashboard/improveskills", id: "improveskills", label: "Improve Skills", icon: CircleFadingArrowUpIcon },
   ];
 
   // Determine active menu item based on current path
