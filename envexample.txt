@@ -10,16 +10,3 @@ NEXT_PUBLIC_GEMINI_API_KEY=<Gemini-api-key>
 
 env name :- .env.local
 
-  apiKey: "AIzaSyBPcPlQQYZCbsEwYOyqSl1oQiWIJRRe5RE",
-
-  authDomain: "career-forge-ai-687db.firebaseapp.com",
-
-  projectId: "career-forge-ai-687db",
-
-  storageBucket: "career-forge-ai-687db.firebasestorage.app",
-
-  messagingSenderId: "401572893336",
-
-  appId: "1:401572893336:web:b1c94eecc18eb2ec5a76ed",
-
-  measurementId: "G-SP7WLTWLQT"

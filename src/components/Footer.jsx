@@ -41,7 +41,7 @@ const Footer = () => {
                   ⚡
                 {/* </motion.span> */}
                 <h1 className="text-xl md:text-2xl font-bold bg-gradient-to-r from-purple-400 to-blue-400 text-transparent bg-clip-text">
-                  Career Forge AI
+                  Learning Forge AI
                 </h1>
               </div>
             </Link>
@@ -91,7 +91,7 @@ const Footer = () => {
         <div className="border-t border-gray-200 dark:border-gray-700 pt-8">
           <div className="flex flex-col md:flex-row justify-between items-center gap-4">
             <div className="text-gray-600 dark:text-gray-400 text-sm">
-              © {new Date().getFullYear()} Career Forge AI. All rights reserved.
+              © {new Date().getFullYear()} Learning Forge AI. All rights reserved.
             </div>
             <div className="flex items-center gap-2 text-gray-600 dark:text-gray-400 text-sm">
               <span>Made with</span>

@@ -344,7 +344,7 @@ const RenderAssistantMessage = ({ children }) => {
               <CardContent className="pt-6">
                 <div className="text-center py-8 text-muted-foreground">
                   <GraduationCap className="w-12 h-12 mx-auto mb-4 opacity-50" />
-                  <p className="text-lg">Career guidance data is being prepared...</p>
+                  <p className="text-lg">Learning Path data is being prepared...</p>
                   <p className="text-sm mt-2">Try asking about a specific role or skill!</p>
                 </div>
               </CardContent>

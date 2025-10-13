@@ -131,7 +131,7 @@ const UserLayout = ({ children }) => {
                     ⚡
                   </span>
                   <h1 className="text-xl md:text-xl font-bold bg-gradient-to-r from-purple-400 to-blue-400 text-transparent bg-clip-text">
-                    Career Forge AI
+                    Learning Forge AI
                   </h1>
                 </div>
               </div>

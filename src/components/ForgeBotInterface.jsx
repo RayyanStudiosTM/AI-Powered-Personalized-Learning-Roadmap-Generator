@@ -12,7 +12,7 @@ export default function ChatInterface() {
       id: Date.now(),
       content: {
         response_type: "text",
-        text_response: "Hi! I am Career Forge AI. How can I help you?",
+        text_response: "Hi! I am Learning Forge AI. How can I help you?",
       },
       role: "assistant",
       timestamp: Date.now(),
@@ -153,7 +153,7 @@ export default function ChatInterface() {
     <div className="flex flex-col h-[90vh] rounded-xl bg-background shadow-xl dark:bg-gray-700 w-ful">
       <div className="flex items-center justify-between p-4 border-b">
         <h2 className="text-xl font-semibold bg-gradient-to-r from-purple-500 via-violet-500 to-pink-500 bg-clip-text text-transparent">
-          Career Forge AI
+          Learning Forge AI
         </h2>
         {selectedOptions.length > 0 && (
           <span className="text-xs bg-blue-100 text-blue-800 px-2 py-1 rounded-full">

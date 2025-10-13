@@ -9,7 +9,7 @@ const CTASection = () => {
       <div className="hidden md:block absolute h-52 w-52 rounded-full  bg-gradient-to-r from-purple-500 via-violet-500 to-pink-500 md:blur-[100px] right-10 top-1/2 -translate-y-1/2  z-0"></div>
       <div className="relative container mx-auto px-4 text-center z-20">
         <h2 className="text-4xl font-bold bg-gradient-to-r from-purple-500 via-violet-500 to-pink-500  bg-clip-text text-transparent mb-6">
-       Forge Your Future with AI-Powered Career Guidance
+       Forge Your Future with AI-Powered Learning Path
         </h2>
         <p className="text-xl text-black/90 dark:text-white/90 mb-8 max-w-2xl mx-auto">
        Unlock personalized career paths, job matches, and skill insights designed just for you.

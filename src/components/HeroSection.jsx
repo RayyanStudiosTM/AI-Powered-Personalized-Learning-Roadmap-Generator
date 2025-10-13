@@ -28,11 +28,11 @@ const HeroSection = () => {
               Shaping Careers with Personalized Guidance <br />
                 <div className="relative mx-auto inline-block w-max [filter:drop-shadow(0px_1px_3px_rgba(27,_37,_80,_0.14))] my-1">
                   {/* <div className="absolute left-0 top-[1px] bg-clip-text bg-no-repeat text-transparent bg-gradient-to-r py-4 from-purple-500 via-violet-500 to-pink-500 [text-shadow:0_0_rgba(0,0,0,0.1)]">
-                <span className="">Career Forge AI</span>
+                <span className="">Learning Forge AI</span>
               </div> */}
                   {/* <br/> */}
                   <div className="relative bg-clip-text md:text-5xl lg:text-7xl  text-transparent bg-no-repeat bg-gradient-to-r from-purple-500 via-violet-500 to-pink-500 ">
-                    <span className="">Career Forge AI</span>
+                    <span className="">Learning Forge AI</span>
                   </div>
                 </div>
               </h2>

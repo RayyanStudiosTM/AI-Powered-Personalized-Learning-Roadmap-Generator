@@ -143,7 +143,6 @@ const Dashboard = () => {
       <div className="max-w-7xl mx-auto">
         {/* Stats Grid */}
         {resumeData && <ResumeDashboard data={resumeData} />}
-        {resumeData && <ResumeReview data={resumeData}/>}
         {!resumeData && (
           <div> No resume found , please upload resume first <Link href={`/resume`} className="text-blue-500">Go Here</Link> </div>
         )}

@@ -225,7 +225,7 @@ export async function POST(request) {
         JSON.stringify({
           response: {
             response_type: "text",
-            text_response: "Hello! I'm Forge-AI. Upload your resume, input a job description, or ask for career guidance to get started.",
+            text_response: "Hello! I'm Forge-AI. Upload your resume, input a job description, or ask for Learning Path to get started.",
             career_advisor_report: null,
           },
           updated_history: history,
