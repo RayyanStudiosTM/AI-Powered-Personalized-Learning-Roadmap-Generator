@@ -82,7 +82,7 @@ const UserLayout = ({ children }) => {
     // { link: "/profile", id: "profile", label: "User Profile", icon: Users },
     { link: "/dashboard/uploadresume", id: "resume", label: "Resume Analyze", icon: TextSelect },
     { link: "/dashboard/careerpath", id: "careerpath", label: "Career Path", icon: Waypoints },
-    { link: "/dashboard/jobsuggestions", id: "jobsuggestions", label: "Job Suggestions", icon: TextSearch },
+    { link: "/dashboard/learningpath", id: "learningpath", label: "Learning Path", icon: Waypoints },
     { link: "/dashboard/forgebot", id: "forgebot", label: "ForgeBot", icon: Bot },
     { link: "/dashboard/improveskills", id: "improveskills", label: "Improve Skills", icon: CircleFadingArrowUpIcon },
   ];
